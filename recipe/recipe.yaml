@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.3.1"
+  version: "1.4.0"
 
 package:
   name: cocoindex
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/cocoindex/cocoindex-${{ version }}.tar.gz
-  sha256: 95b3ea624d6e73329b9c6149bfb9d13858d68c80c12e90e25b9799f44617d5e1
+  sha256: 9eca0fd4db4f999f59af9d2bd8b61ce8d3a9837bb231ab8d0d2f2538475e4b91
 
 build:
   number: 0

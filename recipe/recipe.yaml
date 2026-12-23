@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.4.0"
+  version: "1.4.1"
 
 package:
   name: cocoindex
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/cocoindex/cocoindex-${{ version }}.tar.gz
-  sha256: 9eca0fd4db4f999f59af9d2bd8b61ce8d3a9837bb231ab8d0d2f2538475e4b91
+  sha256: 41af23d26a692a2256291c96d082bee3d96b987c00ff1ea348b5c23e6622da65
 
 build:
   number: 0
@@ -76,11 +76,10 @@ requirements:
     - click >=8.1.8
     - rich >=14.0.0
     - python-dotenv >=1.1.0
-    - watchdog >=6.0.0
+    - watchdog >=7.0.0
     - numpy >=1.23.2
     - psutil >=7.2.1
     - msgspec >=0.19.0
-
 tests:
   - python:
       imports:
